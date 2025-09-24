@@ -1,0 +1,52 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+const title = "Sobre mí · Guillermo Peña";
+const description = "Perfil, experiencia y propósito profesional.";
+---
+<BaseLayout {title} {description}>
+  <section class="container mx-auto px-4 py-10">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="text-center">
+        <img src="/img/perfil.jpg" alt="Guillermo Peña"
+             class="w-72 rounded-full border-4 border-white shadow-md mx-auto" />
+      </div>
+
+      <div>
+        <h1 class="text-3xl font-bold mb-4">Sobre mí</h1>
+        <p class="mb-3">
+          Soy <strong>Ingeniero de Sistemas</strong> y <strong>MBA</strong> con más de 18 años...
+        </p>
+        <p class="mb-6">
+          Como docente universitario, busco que los estudiantes construyan sistemas...
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="p-4 border border-slate-200 rounded-xl bg-slate-50">
+            <h6 class="font-bold mb-2">Áreas de foco</h6>
+            <ul class="list-disc list-inside text-sm space-y-1">
+              <li>BI & Data (Power BI, SQL, ETL)</li>
+              <li>Arquitecturas Web/Móvil</li>
+              <li>Android con Jetpack Compose</li>
+              <li>React + Spring Boot</li>
+            </ul>
+          </div>
+
+          <div class="p-4 border border-slate-200 rounded-xl bg-slate-50">
+            <h6 class="font-bold mb-2">Valores de trabajo</h6>
+            <ul class="list-disc list-inside text-sm space-y-1">
+              <li>Claridad y simplicidad</li>
+              <li>Entrega iterativa (CI/CD)</li>
+              <li>Medición por resultados</li>
+              <li>Aprendizaje continuo</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-6 flex gap-3">
+          <a href="/contacto" class="px-4 py-2 rounded-md bg-blue-600 text-white hover:bg-blue-700">Contáctame</a>
+          <a href="/proyectos" class="px-4 py-2 rounded-md border border-slate-300 hover:bg-slate-100">Ver proyectos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
